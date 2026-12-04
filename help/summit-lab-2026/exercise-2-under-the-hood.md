@@ -1,11 +1,11 @@
 ---
 title: 深入了解 — 优惠、收藏和决策规则
-description: 探索如何在Adobe Journey Optimizer Decisioning中配置优惠、收藏集和资格规则，以控制哪些客户有资格获得哪个产品优惠。
+description: 探索Adobe Journey Optimizer Decisioning中的优惠、收藏集和资格规则如何确定哪些客户有资格享受产品优惠。
 feature: Decisioning
-role: User
-level: Beginner, Intermediate
-doc-type: Tutorial
-duration: 567
+role: Developer, User
+level: Intermediate
+doc-type: Technical Video
+duration: 568
 last-substantial-update: '2026-05-12T00:00:00.000Z'
 jira: KT-21209
 index: false
@@ -33,9 +33,9 @@ level_v2:
     internal-label: Intermediate
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: d4f3ee0d644b4f962763e6807f014efe132a9a05
+source-git-commit: 76e8e9b0f67ec3b03a23434484093d47397e1f72
 workflow-type: tm+mt
-source-wordcount: '64'
+source-wordcount: '60'
 ht-degree: 0%
 ---
 
@@ -43,4 +43,4 @@ ht-degree: 0%
 
 探索如何在Adobe Journey Optimizer Decisioning中配置优惠、收藏集和资格规则，以控制哪些客户有资格获得哪个产品优惠。
 
->[!VIDEO](https://video.tv.adobe.com/v/3491100/?captions=chi_hans&learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3491078/?learn=on&enablevpops)

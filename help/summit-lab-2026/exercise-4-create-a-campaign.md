@@ -1,12 +1,11 @@
 ---
-title: 练习4 — 创建营销活动以投放Web决策
-description: 将选择策略链接到基于代码的体验，以实现实时Web横幅个性化。
-feature: Campaigns, Code-based Experiences
-role: User
-level: Beginner, Intermediate
-doc-type: Tutorial
-duration:
-last-substantial-update: 2026-11-18
+title: 练习4 — 通过营销活动投放Web决策
+description: 在本练习中，您将选择策略链接到基于代码的体验，以实现实时Web横幅个性化。
+role: Developer, User
+level: Intermediate
+doc-type: Technical Video
+duration: 578
+last-substantial-update: 2026-12-04
 jira: KT-23180
 index: false
 autotag-review: '2026-05-14T18:11:56.742Z'
@@ -34,14 +33,14 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 61aed3afd36bd2d4c37d08e0b7a1590bac86400d
+source-git-commit: 76e8e9b0f67ec3b03a23434484093d47397e1f72
 workflow-type: tm+mt
 source-wordcount: '56'
 ht-degree: 0%
 ---
 
-# 练习4 — 创建营销活动以向网站投放决策
+# 练习4 — 通过营销活动投放Web决策
 
 在本练习中，您将选择策略链接到基于代码的体验，以实现实时Web横幅个性化。
 
->[!VIDEO](https://video.tv.adobe.com/v/3508548/?captions=chi_hans&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3508540/?learn=on)
