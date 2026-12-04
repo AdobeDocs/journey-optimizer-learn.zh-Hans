@@ -43,4 +43,4 @@ ht-degree: 0%
 
 创建个性化的AI优化模型和基于规则的排名公式，然后将优惠收藏集、资格规则和排名方法组合到可重复使用的选择策略中。
 
->[!VIDEO](https://video.tv.adobe.com/v/3508717/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3508725/?captions=chi_hans&learn=on&enablevpops)
