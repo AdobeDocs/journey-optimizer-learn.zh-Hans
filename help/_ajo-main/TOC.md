@@ -3,10 +3,10 @@ user-guide-title: Journey Optimizer 教程
 user-guide-breadcrumb: Journey Optimizer Learn
 user-guide-description: 这些是 Journey Optimizer 教程。
 auto-video-transcripts: true
-source-git-commit: bd7ef4d89a72dcea0cb04a8518bb68bb78980e2c
+source-git-commit: b2e6c25d304a0f2f36e8661134514db8e069af3a
 workflow-type: tm+mt
-source-wordcount: '1601'
-ht-degree: 99%
+source-wordcount: '1651'
+ht-degree: 96%
 ---
 
 # Journey Optimizer 教程 {#tutorials}
@@ -188,6 +188,7 @@ ht-degree: 99%
     + 从外部触发器和交互触发决策 {#trigger}
       + [在提交表单时触发历程](https://experienceleague.adobe.com/zh-hans/docs/journey-optimizer-learn/trigger-journey-on-form-submission/introduction){target="_blank"}
       + [使用实时天气数据对产品建议进行个性化设置](https://experienceleague.adobe.com/zh-hans/docs/journey-optimizer-learn/personalizing-offers-with-real-time-weather-data/introduction){target="_blank"}
+    + [Adobe Journey Optimizer中由AI提供支持的Web体验决策（教程）](https://experienceleague.adobe.com/zh-hans/docs/journey-optimizer-learn/ai-powered-decisioning-for-web-experiences/introduction){target="_blank"}
   + 决策管理 {#decision-management}
     + [决策管理简介](/help/decision-management/introduction-to-decision-management.md)
     + [决策管理功能演示](/help/decision-management/demo-of-decision-management-capabilities.md)
@@ -280,5 +281,6 @@ ht-degree: 99%
   + Summit Labs {#summit-labs}
     + [使用 Adobe Journey Optimizer (2024) 构建个性化的移动体验](https://experienceleague.adobe.com/zh-hans/docs/journey-optimizer-learn/build-personalized-mobile-moments/lab-overview){target="_blank"}
     + [在 Adobe Journey Optimizer (2025) 中将编排扩展到全渠道参与](https://experienceleague.adobe.com/zh-hans/docs/journey-optimizer-learn/scaling-orchestration-to-omnichannel-engagement/introduction){target="_blank"}
+    + [Adobe Journey Optimizer中由AI支持的Web体验决策(2026)](https://experienceleague.adobe.com/zh-hans/docs/journey-optimizer-learn/ai-powered-decisioning-for-web-experiences/introduction){target="_blank"}
 + 实时会话和深入探讨 {#live-sessions-and-deep-dives}
   + [Experience League LIVE 节目录像](/help/_ajo-main/experience-league-live-show-recordings.md)

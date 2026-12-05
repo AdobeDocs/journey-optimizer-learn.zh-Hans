@@ -1,11 +1,11 @@
 ---
-title: Adobe Journey Optimizer中由AI提供支持的Web体验决策 — 简介
-description: 了解如何使用Adobe Journey Optimizer构建决策系统。 配置逻辑以根据财务配置文件和实时操作确定最适合每位客户的产品选件，然后通过Web横幅和短信以一致方式部署。
+title: Adobe Journey Optimizer web decisioning — 简介
+description: 了解如何在Adobe Journey Optimizer中构建决策工作流，以选择个性化的产品选件并通过Web横幅和短信交付它们。
 feature: Decisioning
-role: User
-level: Beginner, Intermediate
+role: Developer, User
+level: Intermediate
 doc-type: Tutorial
-duration: 168
+duration: 169
 last-substantial-update: '2026-05-12T00:00:00.000Z'
 jira: KT-21181
 autotag-review: '2026-05-12T17:43:19.265Z'
@@ -34,9 +34,9 @@ level_v2:
 topic_v2:
   - id: e9001ce2-5245-4a8e-8601-dd958009072f
     internal-label: Web experience
-source-git-commit: d4f3ee0d644b4f962763e6807f014efe132a9a05
+source-git-commit: 76e8e9b0f67ec3b03a23434484093d47397e1f72
 workflow-type: tm+mt
-source-wordcount: '135'
+source-wordcount: '161'
 ht-degree: 0%
 ---
 
@@ -48,4 +48,8 @@ ht-degree: 0%
 
 >[!VIDEO](https://video.tv.adobe.com/v/3489068/?captions=chi_hans&learn=on&enablevpops)
 
-在[此处](https://adobelabs.dev/developers/l610/)查看工作簿。
+在[此处](https://adobelabs.dev/events/summit26/developers/l610/)查看Summit实验室工作簿。
+
+>[!NOTE]
+>
+>本教程中使用的实验室环境仅在实时Summit会话期间可用。 请参考Summit Lab工作簿，以了解工作流程。 您可能无法重现自己环境中的每一步骤。

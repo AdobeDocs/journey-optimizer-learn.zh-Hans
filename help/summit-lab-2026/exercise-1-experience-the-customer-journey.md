@@ -1,11 +1,11 @@
 ---
 title: 体验客户历程
-description: 探索SecurFinancial演示网站上的端到端客户体验 — 从匿名访客到具有个性化产品优惠的注册用户，再到触发实时短信的贷款申请 — 所有这些都由Adobe Journey Optimizer编排。
+description: 探索SecurFinancial客户历程，从匿名访客到个性化的产品优惠，再到贷款申请触发的短信。
 feature: Journeys, Decisioning
-role: User
-level: Beginner, Intermediate
-doc-type: Technical Video
-duration: 198
+role: Developer, User
+level: Intermediate
+doc-type: Tutorial
+duration: 199
 last-substantial-update: '2026-05-12T00:00:00.000Z'
 jira: KT-21187
 recommendations: noCatalog, noDisplay
@@ -40,9 +40,9 @@ topic_v2:
     internal-label: Customer experience
   - id: d00e9f03-e50b-4162-b143-0c0817c937c2
     internal-label: Customer journeys
-source-git-commit: d4f3ee0d644b4f962763e6807f014efe132a9a05
+source-git-commit: 76e8e9b0f67ec3b03a23434484093d47397e1f72
 workflow-type: tm+mt
-source-wordcount: '92'
+source-wordcount: '73'
 ht-degree: 0%
 ---
 
