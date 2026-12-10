@@ -28,7 +28,7 @@ level_v2:
     internal-label: Beginner
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: d4f3ee0d644b4f962763e6807f014efe132a9a05
+source-git-commit: dc29219ecc60b914f89ab5f7f8a67b67dfcd491a
 workflow-type: tm+mt
 source-wordcount: '3810'
 ht-degree: 35%
@@ -358,7 +358,7 @@ CARDS
 
 ### 短信/彩信/RCS
 
-使用标准提供商（Twilio、Synch或Infobip）或使用自定义短信提供商配置&#x200B;**短信/彩信/RCS渠道**：
+使用标准提供商（Twilio、Sinch或Infobip）或使用自定义SMS提供商配置&#x200B;**SMS/MMS/RCS渠道**：
 
 <!--
 CARDS
