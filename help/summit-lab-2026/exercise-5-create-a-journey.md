@@ -36,4 +36,4 @@ ht-degree: 0%
 
 在本练习中，您将为短信选件投放在行为触发的历程中重用选择策略。
 
->[!VIDEO](https://video.tv.adobe.com/v/3509233/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3509242/?captions=chi_hans&learn=on&enablevpops)
